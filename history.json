@@ -1703,5 +1703,24 @@
       "XLK": 37.0
     },
     "backfilled": false
+  },
+  {
+    "date": "2026-12-07",
+    "verdict": "BROAD",
+    "sectors_over_30": 11,
+    "breadth": {
+      "XLV": 95.0,
+      "XLP": 94.0,
+      "XLU": 93.0,
+      "XLRE": 90.0,
+      "XLY": 85.0,
+      "XLB": 83.0,
+      "XLF": 81.0,
+      "XLI": 80.0,
+      "XLE": 67.0,
+      "XLC": 64.0,
+      "XLK": 33.0
+    },
+    "backfilled": false
   }
 ]
