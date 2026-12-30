@@ -1988,5 +1988,24 @@
       "XLE": 23.0
     },
     "backfilled": false
+  },
+  {
+    "date": "2026-12-29",
+    "verdict": "BROAD",
+    "sectors_over_30": 10,
+    "breadth": {
+      "XLRE": 100.0,
+      "XLU": 97.0,
+      "XLP": 84.0,
+      "XLV": 82.0,
+      "XLI": 82.0,
+      "XLY": 75.0,
+      "XLC": 73.0,
+      "XLF": 65.0,
+      "XLB": 57.0,
+      "XLK": 42.0,
+      "XLE": 23.0
+    },
+    "backfilled": false
   }
 ]
